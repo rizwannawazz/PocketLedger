@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">PocketLedger</string>
+    <string name="offline_badge">100% Offline • Local SQLite</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_receivables">People</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_history">History</string>
+    <string name="vault_settings">Backup &amp; Security</string>
+    <string name="total_financial_position">Total Financial Position</string>
+    <string name="current_savings">Current Savings</string>
+    <string name="total_receivables">Total Receivables</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="outstanding_by_person">Outstanding by Person</string>
+    <string name="savings_and_receivables_overview">Savings &amp; Receivables Overview</string>
+    <string name="add_money_to_savings">Add to Savings</string>
+    <string name="withdraw_from_savings">Withdraw Savings</string>
+    <string name="lend_money">Lend Money</string>
+    <string name="record_repayment">Money Returned</string>
+    <string name="backup_export_title">Export JSON Backup</string>
+    <string name="backup_share_title">Share Backup File</string>
+    <string name="backup_restore_title">Restore from Backup</string>
+    <string name="pin_lock_title">App PIN Lock</string>
+</resources>

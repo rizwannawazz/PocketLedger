@@ -1,0 +1,6 @@
+{
+  "name": "PocketLedger",
+  "description": "100% offline personal finance ledger for savings, receivables, loan repayments, transaction history, and local Roman Urdu & English transaction entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
